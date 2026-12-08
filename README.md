@@ -1,5 +1,9 @@
 # Lumen Cup Soccer
 
+[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/kazunokoinobori/makefun-soccer-1208/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/kazunokoinobori/makefun-soccer-1208/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+
 A complete 5-a-side soccer game that runs from plain static files — no build
 step, no network. Open `game/index.html` in desktop Chrome and play.
 
